@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>KMW ONLINE - Donate</title>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+			rel="stylesheet"
+		/>
+		<style>
+			/* Reset */
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+
+			body {
+				font-family: 'Roboto', sans-serif;
+				background: linear-gradient(135deg, #ff7e00, #ff4500);
+				color: #fff;
+				height: 100vh;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+
+			.container {
+				background: rgba(0, 0, 0, 0.1);
+				border-radius: 20px;
+				padding: 50px 40px;
+				text-align: center;
+				max-width: 500px;
+				width: 90%;
+				box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+				animation: fadeIn 1s ease forwards;
+			}
+
+			@keyframes fadeIn {
+				from {
+					opacity: 0;
+					transform: translateY(-20px);
+				}
+				to {
+					opacity: 1;
+					transform: translateY(0);
+				}
+			}
+
+			h1 {
+				font-size: 2.5rem;
+				margin-bottom: 20px;
+				background: linear-gradient(90deg, #ffd700, #ffa500);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+
+			p {
+				font-size: 1.1rem;
+				margin-bottom: 40px;
+				line-height: 1.6;
+			}
+
+			.btn {
+				display: inline-block;
+				text-decoration: none;
+				color: #fff;
+				background: linear-gradient(45deg, #ffa500, #ff7e00);
+				padding: 15px 30px;
+				border-radius: 50px;
+				font-weight: bold;
+				font-size: 1.2rem;
+				box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+				transition: all 0.3s ease;
+			}
+
+			.btn:hover {
+				transform: translateY(-3px) scale(1.05);
+				box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+				background: linear-gradient(45deg, #ff7e00, #ff4500);
+			}
+
+			.telegram-icon {
+				vertical-align: middle;
+				width: 24px;
+				height: 24px;
+				margin-right: 10px;
+				filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.4));
+			}
+
+			footer {
+				margin-top: 30px;
+				font-size: 0.9rem;
+				color: rgba(255, 255, 255, 0.7);
+			}
+
+			@media (max-width: 480px) {
+				h1 {
+					font-size: 2rem;
+				}
+				p {
+					font-size: 1rem;
+				}
+				.btn {
+					font-size: 1rem;
+					padding: 12px 25px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<h1>KMW ONLINE</h1>
+			<p>
+				Поддержи наш проект и помоги ему развиваться! Для доната перейди в
+				нашего Telegram-бота.
+			</p>
+			<a class="btn" href="https://t.me/DonatBriliant_bot" target="_blank">
+				<img
+					class="telegram-icon"
+					src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
+					alt="Telegram"
+				/>
+				Перейти в бота
+			</a>
+			<footer>Спасибо за вашу поддержку ❤️</footer>
+		</div>
+	</body>
+</html>
